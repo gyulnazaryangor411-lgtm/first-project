@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #16205F;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.burger {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.ashot {
+    padding: 18px 0;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.alen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.karen {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 1.2;
+    color: #F59E0B;
+}
+
+.gor {
+    width: 34px;
+    height: 34px;
+    border: 4px solid #F59E0B;
+    border-radius: 8px;
+    transform: rotate(15deg);
+}
+
+.narek {
+    display: flex;
+    gap: 32px;
+}
+
+.narek a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #16205F;
+    transition: color 0.2s;
+}
+
+.narek a:hover {
+    color: #FF9900;
+}
+
+.aram {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.hayk {
+    border: 2px solid #16205F;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.hayk:hover {
+    background-color: #16205F;
+    color: #ffffff;
+}
+
+.tigran {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.david {
+    padding: 40px 0 80px;
+}
+
+.levon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 520px;
+}
+
+.suren {
+    background-color: #ffffff;
+    width: 50%;
+    padding: 45px 45px 45px 0;
+    border-top-right-radius: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.suren h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #16205F;
+}
+
+.suren p {
+    font-size: 15px;
+    color: #475569;
+    margin-bottom: 30px;
+    max-width: 440px;
+}
+
+.vahan {
+    display: inline-block;
+    background: linear-gradient(90deg, #FF9900 0%, #FACC15 100%);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 13px 28px;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(255, 153, 0, 0.35);
+    transition: transform 0.2s;
+}
+
+.vahan:hover {
+    transform: translateY(-2px);
+}
+
+.armen {
+    position: absolute;
+    right: 20px;
+    top: 0;
+    width: 60%;
+    height: 520px;
+    z-index: 1;
+}
+
+.armen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 80px;
+}
+
+.artur {
+    padding: 60px 0 90px;
+}
+
+.gagik {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.samvel {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.vahe {
+    background-color: #FEF08A;
+    min-width: 54px;
+    height: 54px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gevorg h3 {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    color: #16205F;
+}
+
+.gevorg p {
+    font-size: 13.5px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+    .levon {
+        flex-direction: column;
+    }
+
+    .suren {
+        width: 100%;
+        padding: 20px 0 40px;
+        border-radius: 0;
+    }
+
+    .armen {
+        position: static;
+        width: 100%;
+        height: 360px;
+    }
+
+    .gagik {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .narek {
+        display: none;
+    }
+
+    .suren h1 {
+        font-size: 34px;
+    }
+}
